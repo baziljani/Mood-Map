@@ -1,0 +1,20 @@
+.canvas {
+    position: relative;
+    margin: 0 auto;
+    width: 80%;
+    height: 400px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: crosshair;
+    transition: background 0.5s;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 28px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}

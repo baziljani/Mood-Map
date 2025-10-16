@@ -1,0 +1,17 @@
+.emoji-btn {
+    background: none;
+    border: none;
+    font-size: 26px;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.emoji-btn:hover {
+    transform: scale(1.2);
+}
+
+.emoji-selected {
+    transform: scale(1.4);
+    border-bottom: 3px solid #555;
+}

@@ -1,0 +1,22 @@
+.app {
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+  transition: background-color 0.8s ease;
+}
+
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.emoji-bar {
+  margin-top: 20px;
+}
